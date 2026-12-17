@@ -1,0 +1,10 @@
+{
+  "music_disc.disc_christmas": {
+    "sounds": [
+      {
+        "name": "minecraft:records/disc_christmas",
+        "stream": true
+      }
+    ]
+  }
+}
