@@ -17,7 +17,6 @@
 
 # 12/25 更新後新增
 ```diff
-+ 聖誕樹葉燈飾：*_leaves
 + 聖誕樹苗：*_sapling
 + 聖誕箱子：christmas
 + 聖誕箱子船：christmas_*_chest_boat
