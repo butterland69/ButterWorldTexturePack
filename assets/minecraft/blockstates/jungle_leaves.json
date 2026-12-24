@@ -1,0 +1,16 @@
+{
+"_comment": "Poopded",
+"variants": {
+	"":[
+	{
+	"model": "minecraft:block/jungle_leaves"
+	},
+	{
+	"model": "minecraft:block/jungle_leaves_1"
+	},
+	{
+	"model": "minecraft:block/jungle_leaves_2"
+	}
+	]
+}
+}
